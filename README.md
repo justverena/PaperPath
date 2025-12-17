@@ -6,8 +6,7 @@ The app uses the **Google Books API** to fetch real data and provides a clean, s
 
 ## App Preview
 
-<video src="paperpath-demo.mp4" controls autoplay loop muted width ="320"></video>
-
+![Demo Video](https://github.com/justverena/PaperPath/blob/main/paperpath-demo.mp4)
 
 ## Features
 
@@ -46,3 +45,13 @@ The app uses the **Google Books API** to fetch real data and provides a clean, s
 - Reusable table view cells
 - Centralized API manager
 - Codable models for API parsing
+
+## Getting Started
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/PaperPath.git
+2.	Open the project:
+ open PaperPath.xcodeproj
+3.	Install dependencies (if using CocoaPods / SPM)
+4.	Run on iPhone Simulator or a real device
